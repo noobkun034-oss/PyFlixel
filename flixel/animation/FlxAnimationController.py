@@ -38,3 +38,5 @@ class FlxAnimationController:
     destroyAnimations()
     for anim in self._animations:
       add(anim.name, anim.frames, anim.frameRate, anim.looped, anim.flipX, anim.flipY)
+    if not self._prerotated == null:
+      
